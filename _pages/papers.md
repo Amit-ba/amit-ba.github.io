@@ -18,6 +18,20 @@ Amit Ben-Artzy, Roy Schwartz
 
 
 <div class="citation">
+  <h3 class="archive__item-title" style="margin-bottom: 0.2em;">Beyond State Capacity: Why Retrieval Breaks in Mamba</h3>
+  <p class="archive__item-excerpt" style="margin-bottom: 0.2em;">
+    <em>ICLR 2027</em><br>
+    Nir Yarden, Amit Ben-Artzy, Roy Schwartz
+  </p>
+  <div style="margin-top: 0.5em;">
+    <a href="https://arxiv.org/abs/2610.19709" class="btn btn--custom">ArXiv</a>
+    <a href="https://github.com/schwartz-lab-NLP/beyond_state_capacity" class="btn btn--custom"> Code</a>
+  </div>
+</div>
+
+
+
+<div class="citation">
   <h3 class="archive__item-title" style="margin-bottom: 0.2em;">Global Divergence, Local Convergence: Representation Geometry in SSMs and Transformers</h3>
   <p class="archive__item-excerpt" style="margin-bottom: 0.2em;">
     <em>EMNLP 2026 (Main)</em><br>
